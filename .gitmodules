@@ -1,0 +1,3 @@
+[submodule "pdf-summarizer"]
+	path = pdf-summarizer
+	url = git@github.com:wandb/summarization-demo.git
