@@ -18,7 +18,6 @@ In this workshop, you will learn how to:
 
 ## Repository Structure
 
-.
 ├── intro-workshop/
 │ └── walkthrough notebook demonstrating Weave tracing and evaluation
 │
