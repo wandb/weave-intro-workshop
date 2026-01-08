@@ -18,15 +18,6 @@ In this workshop, you will learn how to:
 
 ## Repository Structure
 
-├── intro-workshop/
-│ └── walkthrough notebook demonstrating Weave tracing and evaluation
-│
-├── pdf_summarizer/
-│ └── Streamlit app (Git submodule) that summarizes PDFs and logs results to Weave
-│
-└── README.md
-
-
 ### `intro-workshop/`
 Contains a step-by-step walkthrough notebook that demonstrates:
 - Prompt tracing
